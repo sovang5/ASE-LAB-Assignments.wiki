@@ -22,6 +22,24 @@ Iterations Info:
 
 
 
+Iteration 1:
+
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-1/Documentation/iteration1.png)
+
+
+Iteration 2:
+
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-1/Documentation/iteration2.png)
+
+
+Iteration 3:
+
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-1/Documentation/iteration3.png)
+
+
 
 
 
