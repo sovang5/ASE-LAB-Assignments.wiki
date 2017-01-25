@@ -40,6 +40,14 @@ Iteration 3:
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-1/Documentation/iteration3.png)
 
 
+Question 3:
+
+Create Wiki page. Create a wiki page for your lab assignment through Github.
+
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-1/Documentation/lab-1_wiki_page.png)
+
+
 
 
 
