@@ -1,4 +1,5 @@
 Name: Sovan Ghosh
+
 Class ID: 28
 
 Question 1: 
@@ -13,4 +14,14 @@ Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and s
 
 Board Creation:
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-1/Documentation/board_print.png)
+
+Iterations Info:
+
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-1/Documentation/Iteration_info.png)
+
+
+
+
+
 
