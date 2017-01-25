@@ -72,6 +72,11 @@ Local to remote connection via GIT Shell:
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-1/Documentation/local_to_remote_cmd.png)
 
 
+Documentation and Source creation:
+
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-1/Documentation/documentaion_creation.png)
+
 
 
 
