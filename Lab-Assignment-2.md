@@ -24,3 +24,29 @@ Login page Wireframe:
 register page Wireframe::
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-2/Documentation/register_webframe.png)
+
+
+Register page:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-2/Documentation/register.png)
+
+
+Home Page:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-2/Documentation/waether_map_condition.png)
+
+
+Implement local Storage:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-2/Documentation/create_local_storage.png)
+
+
+
+Implement Autocomplete:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-2/Documentation/autocomplete_place.png)
+
+
+JSlint Code Check:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-2/Documentation/jslint_report.png)
