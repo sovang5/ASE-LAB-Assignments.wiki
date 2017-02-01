@@ -25,6 +25,11 @@ register page Wireframe::
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-2/Documentation/register_webframe.png)
 
+
+Home page wireFrame:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-2/Documentation/home_webframe.png)
+
 Screen Shots:
 
 Index page:
