@@ -1,0 +1,32 @@
+Name: Sovan Ghosh
+Class ID:28
+
+Questions:
+
+
+1.	OAuth Login & Registration
+Create Login to your application using Social login by using any of the OAuth 2.0 Service from Social Networking Service Providers like (Facebook, Google, LinkedIn, Yahoo, Twitter, Instagram, etc.)
+
+2.	Client Side Mash Up
+Create a Mashup application using at least Two Web Services (refer to the web services from the following link).One of them should be from the list of knowledge services.
+
+3.	Application should have good UI/UX. Design a good UI using a wireframe tool.
+
+
+
+
+Screen shots:
+
+Login Page: Using facebook Login:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-3/Documentation/before_login.png)
+
+Login Process:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-3/Documentation/login_page.png)
+
+
+After Login Home Page:
+
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-3/Documentation/after_login_home.png)
