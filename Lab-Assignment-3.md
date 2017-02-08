@@ -12,7 +12,7 @@ Create a Mashup application using at least Two Web Services (refer to the web se
 
 3.	Application should have good UI/UX. Design a good UI using a wireframe tool.
 
-
+I Have used google text to speech converter api  as well as test the sentiment analysis using Alchemy api.
 
 
 Screen shots:
@@ -32,7 +32,7 @@ After Login Home Page:
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-3/Documentation/after_login_home.png)
 
 
-Converting Text into Speech via google text ti speech Api and sentiment analysis using Alchemy Api:
+Converting Text into Speech via google text to speech Api and sentiment analysis using Alchemy Api:
 
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-3/Documentation/Convert_speech_sentiment.png)
