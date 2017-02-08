@@ -38,4 +38,25 @@ Converting Text into Speech via google text ti speech Api and sentiment analysis
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-3/Documentation/Convert_speech_sentiment.png)
 
 
+WireFrame Login page:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-3/Documentation/test_login.png)
+
+
+WireFrame Home Page:
+
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-3/Documentation/home.png)
+
+
+Js lint Code report:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-3/Documentation/jslint1.png)
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-3/Documentation/jslint2.png)
+
+
+
+
+
 
