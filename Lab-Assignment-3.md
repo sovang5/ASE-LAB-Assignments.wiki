@@ -30,3 +30,12 @@ After Login Home Page:
 
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-3/Documentation/after_login_home.png)
+
+
+Converting Text into Speech via google text ti speech Api and sentiment analysis using Alchemy Api:
+
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-3/Documentation/Convert_speech_sentiment.png)
+
+
+
