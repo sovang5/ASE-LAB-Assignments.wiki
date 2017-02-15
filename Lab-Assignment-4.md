@@ -49,7 +49,7 @@ I have used shared preferences for storing the login credentials.
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/shared_pref2.png)
 
 
-6. 
+6.
 
 After Successful Login login page will redirect it to sentiment analysis page where the user can write any text and after pressing the Convert button sentiment of the text will be shown via Alchemy API.
 
