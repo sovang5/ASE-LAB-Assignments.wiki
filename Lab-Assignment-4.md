@@ -33,7 +33,15 @@ App Logo in Phone:
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-14-21-00-24.png)
 
-5. After Successful Login login page will redirect it to sentiment analysis page where the user can write any text and after pressing the Convert button sentiment of the text will be shown via Alchemy API.
+5. I have used shared preferences for storing the login credentials.
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/shared_pref1.png)
+
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/shared_pref2.png)
+
+
+6. After Successful Login login page will redirect it to sentiment analysis page where the user can write any text and after pressing the Convert button sentiment of the text will be shown via Alchemy API.
 
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-13-18-22-48.png) 
@@ -42,6 +50,6 @@ App Logo in Phone:
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-13-18-35-25.png) 
 
-6.API website is given below.
+7.API website is given below.
 
 https://www.ibm.com/watson/developercloud/alchemy-language.html 
