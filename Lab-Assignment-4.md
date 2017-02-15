@@ -42,3 +42,6 @@ App Logo in Phone:
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-13-18-35-25.png) 
 
+6.API website is given below.
+
+https://www.ibm.com/watson/developercloud/alchemy-language.html 
