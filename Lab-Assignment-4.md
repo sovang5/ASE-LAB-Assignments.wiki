@@ -38,7 +38,7 @@ App Logo in Phone:
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-13-18-22-48.png) 
 
-![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-13-18-23-51.png)
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-13-18-34-46.png)
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-13-18-35-25.png) 
 
