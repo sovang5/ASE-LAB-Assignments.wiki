@@ -20,3 +20,25 @@ Here are the screen shots of the app.
 App Logo in Phone:
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-13-19-02-43.png)
+
+2. After opening the app 1st page is login page:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-14-21-00-44.png)
+
+3. If the user is not registered then he/she has to registered first by clicking on register button
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-14-21-00-52.png)
+
+4. After Successful registration register page will redirect the user to login page and check the login credentials.
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-14-21-00-24.png)
+
+5. After Successful Login login page will redirect it to sentiment analysis page where the user can write any text and after pressing the Convert button sentiment of the text will be shown via Alchemy API.
+
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-13-18-22-48.png) 
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-13-18-23-51.png)
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-13-18-35-25.png) 
+
