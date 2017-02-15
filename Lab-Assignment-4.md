@@ -21,13 +21,13 @@ App Logo in Phone:
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-13-19-02-43.png)
 
-2. 
+2.
 
 After opening the app 1st page is login page:
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-14-21-00-44.png)
 
-3. 
+3.
 
 If the user is not registered then he/she has to registered first by clicking on register button
 
@@ -39,7 +39,7 @@ If the user is not registered then he/she has to registered first by clicking on
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-4/Documentation/Screenshot_2017-02-14-21-00-24.png)
 
-5. 
+5.
 
 I have used shared preferences for storing the login credentials.
 
