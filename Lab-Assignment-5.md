@@ -58,3 +58,7 @@ location populate:
 Google map location:
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-5/Documentation/google_map_pic.png)
+
+5. API link:
+
+https://developers.google.com/maps/documentation/android-api/
