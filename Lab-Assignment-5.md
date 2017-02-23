@@ -49,6 +49,10 @@ Select file:
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-5/Documentation/select%20file.png)
 
+Galary view:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-5/Documentation/galary_view.png)
+
 location populate:
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-5/Documentation/register%20details.png)
