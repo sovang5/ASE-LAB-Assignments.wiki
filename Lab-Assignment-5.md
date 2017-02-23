@@ -53,6 +53,13 @@ Galary view:
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-5/Documentation/galary_view.png)
 
+
+Getting Picture from Camera View:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-5/Documentation/camera1.png)
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-5/Documentation/camera2.png)
+
 location populate:
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-5/Documentation/register%20details.png)
