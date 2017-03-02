@@ -10,7 +10,7 @@ Question:
 
 
  
-I have developed two apps where the First app is cardboard app where I used Spatial audio. When you move your head then the sound direction also changes. In 2nd app I have used android wear, Where a user can track his/her location in the android wear.
+I have developed two apps where the First app is cardboard app where I used Spatial audio. When you move your head then the sound direction also changes. In 2nd app I have used android wear, Where a user can track his/her location in the android wear with picture.
 
 
 Screenshots:
@@ -40,3 +40,38 @@ Towards Sea wave:
 upward direction:
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-6/Documentation/upwards.png)
+
+
+<------------------------------------------------------------------------------------------------------------------------>
+
+2nd App:
+
+Android Wear:
+
+Emulator connected:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-6/Documentation/connected%20emulator.png)
+
+Installed app icon in Wear:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-6/Documentation/instaled_app.png)
+
+Home Scree:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-6/Documentation/location.png)
+
+
+location tracing:
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-6/Documentation/location_tracing.PNG)
+
+
+Used Api website:
+
+google maps: https://developers.google.com/maps/
+
+spatial audio: https://developers.google.com/vr/concepts/spatial-audio
+
+
+
+
