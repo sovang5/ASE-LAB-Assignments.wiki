@@ -26,5 +26,16 @@ Screenshots:
 
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-8/Documentation/4.PNG)
 
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-8/Documentation/11.PNG)
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-8/Documentation/12.PNG)
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-8/Documentation/YSlowHome.png)
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-8/Documentation/YSlowGrade.png)
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-8/Documentation/YSlowStatistics.png)
+
+![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-8/Documentation/YSlowComponents.png)
 
 
