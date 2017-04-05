@@ -65,6 +65,11 @@ AWS deployment:
 ![](https://github.com/sovang5/ASE-LAB-Assignments/blob/master/LAB-10/Documentation/AWS6.png)
 
 
+Url of the app deployment:
+
+
+http://assignment10.2pset3b38v.us-west-2.elasticbeanstalk.com
+
 
 
 
